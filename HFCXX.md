@@ -7,8 +7,9 @@ HFCXX is a small software package used for Restricted Hartree Fock (RHF) simulat
 * Output of molecular orbitals in terms of constituting atomic orbitals
 
 ## Compilation
-A Makefile is added for easy compilation on Linux and Mac. For the Windows version binaries will be make (upcoming).
+A Makefile is added for easy compilation on Linux and Mac. For the Windows version binaries will be made (upcoming).
 
 ## Upcoming features
 * Additional basis-sets (STO-6G, 3-21g)
 * Geometry optimization
+* Binaries (32 and 64 bits) for Windows platforms
