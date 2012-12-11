@@ -1,12 +1,16 @@
 # Hartree-Fock C++ Program
 
 ## Introduction
-HFCXX is a small software package used for Restricted Hartree Fock (RHF) simulations. It is written in C++ and should run decently fast up to large molecules.
+HFCXX is a small software package used for Restricted Hartree Fock (RHF) simulations. It is written in C++ and should run decently fast for small to medium number of molecules.
 
 ## Features
 * RHF
-* Multiple basis-sets
+* STO-3G basis-set
 * Output of molecular orbitals in terms of constituting atomic orbitals
 
 ## Compilation
 A Makefile is added for easy compilation on Linux and Mac. For the Windows version binaries will be make (upcoming).
+
+## Upcoming features
+* Additional basis-sets (STO-6G, 3-21g)
+* Geometry optimization
