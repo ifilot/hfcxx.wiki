@@ -1,10 +1,8 @@
-Welcome to the Wiki of HFCXX
-============================
-
 ## Introduction
 HFCXX is a small software package used for Restricted Hartree Fock (RHF) simulations. It is written in C++ and should run decently fast for small to medium number of molecules.
 
-[Files](wiki/Files)
+Navigation
+* [Files](wiki/Files)
 
 ## Features
 * RHF
