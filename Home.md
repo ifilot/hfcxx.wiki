@@ -4,6 +4,7 @@ HFCXX is a small software package used for Restricted Hartree Fock (RHF) simulat
 ### Navigation
 * [Files](wiki/Files)
 * [Technical Details](wiki/Technical_details)
+* [References](wiki/References)
 
 ## Features
 * RHF
