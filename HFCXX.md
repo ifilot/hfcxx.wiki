@@ -9,6 +9,9 @@ HFCXX is a small software package used for Restricted Hartree Fock (RHF) simulat
 ## Compilation
 A Makefile is added for easy compilation on Linux and Mac. For the Windows version binaries will be made (upcoming).
 
+## Upcoming improvements
+* Improved matrix diagonalization algorithm(s)
+
 ## Upcoming features
 * Additional basis-sets (STO-6G, 3-21g)
 * Geometry optimization
