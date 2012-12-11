@@ -1,5 +1,4 @@
-Hartree-Fock C++ Program
-========================
+# Hartree-Fock C++ Program #
 
 Introduction
 ------------
@@ -14,4 +13,3 @@ Features
 Compilation
 -----------
 A Makefile is added for easy compilation on Linux and Mac. For the Windows version binaries will be make (upcoming).
-
